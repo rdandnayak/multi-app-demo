@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/static/">
+    <title>Static App - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Static HTML/JS App <span class="badge">Vanilla JS</span></h1>
+            <p>Demonstrating base path: <code>/static/</code></p>
+        </header>
+
+        <nav>
+            <a href="/static/">Home</a>
+            <a href="/static/about.html">About</a>
+            <a href="/static/contact.html" class="active">Contact</a>
+        </nav>
+
+        <main>
+            <h2>Contact Information</h2>
+
+            <div class="info-box">
+                <h3>Micro-Frontend Architecture Demo</h3>
+                <p>This demo showcases a reverse proxy pattern for combining multiple independent web applications under a single domain.</p>
+            </div>
+
+            <h3>Repository Structure</h3>
+            <div class="code">
+micro-front-demo/<br>
+├── gateway/          → Nginx reverse proxy<br>
+├── react-app/        → React + Vite<br>
+├── angular-app/      → Angular standalone<br>
+└── static-app/       → This app (vanilla HTML/JS)
+            </div>
+
+            <h3>Base Path Configuration</h3>
+            <p>Each application is configured to work with its designated base path:</p>
+            <ul>
+                <li><strong>/react/</strong> - Configured in vite.config.js and React Router basename</li>
+                <li><strong>/angular/</strong> - Configured in angular.json and APP_BASE_HREF</li>
+                <li><strong>/static/</strong> - Configured using HTML &lt;base&gt; tag</li>
+            </ul>
+
+            <div class="info-box">
+                <h3>Try It Out</h3>
+                <p>Navigate between different micro-frontends:</p>
+                <ul>
+                    <li><a href="/">Gateway Home</a></li>
+                    <li><a href="/react/">React App</a></li>
+                    <li><a href="/angular/">Angular App</a></li>
+                    <li><a href="/static/">Static App (current)</a></li>
+                </ul>
+                <p>Notice that navigating between apps causes a full page reload - this is the expected trade-off for true application independence.</p>
+            </div>
+
+            <h3>Deployment</h3>
+            <p>Each app can be deployed independently:</p>
+            <ul>
+                <li>Build Docker image for the app</li>
+                <li>Deploy to any container platform</li>
+                <li>No coordination needed with other teams</li>
+                <li>Gateway automatically routes to new version</li>
+            </ul>
+
+            <a href="/" class="back-link">← Back to Gateway Home</a>
+        </main>
+
+        <footer>
+            <p>Static Micro-Frontend | Independent deployment | Zero dependencies</p>
+        </footer>
+    </div>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/static/">
+    <title>Static App - About</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Static HTML/JS App <span class="badge">Vanilla JS</span></h1>
+            <p>Demonstrating base path: <code>/static/</code></p>
+        </header>
+
+        <nav>
+            <a href="/static/">Home</a>
+            <a href="/static/about.html" class="active">About</a>
+            <a href="/static/contact.html">Contact</a>
+        </nav>
+
+        <main>
+            <h2>About This Static App</h2>
+
+            <div class="info-box">
+                <h3>Technology Stack</h3>
+                <ul>
+                    <li><strong>HTML5</strong> - Semantic markup</li>
+                    <li><strong>CSS3</strong> - Modern styling with gradients and flexbox</li>
+                    <li><strong>Vanilla JavaScript</strong> - No frameworks needed</li>
+                    <li><strong>Nginx</strong> - Lightweight web server in Docker</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>Micro-Frontend Benefits</h3>
+                <p>This static app demonstrates several key advantages of the micro-frontend architecture:</p>
+                <ul>
+                    <li><strong>Technology Independence</strong> - No need to match frameworks with other apps</li>
+                    <li><strong>Simple Deployment</strong> - Just copy files to web server, no build process</li>
+                    <li><strong>Fast Loading</strong> - Minimal payload, no framework overhead</li>
+                    <li><strong>Easy Maintenance</strong> - Straightforward HTML/CSS/JS</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>Docker Setup</h3>
+                <p>This app runs in a minimal Docker container:</p>
+                <div class="code">
+FROM nginx:alpine<br>
+COPY . /usr/share/nginx/html<br>
+EXPOSE 80
+                </div>
+                <p>That's it! Only 3 lines for the Dockerfile.</p>
+            </div>
+
+            <h3>Comparison with Other Apps</h3>
+            <ul>
+                <li><strong>React App</strong> (/react/) - Uses Vite bundler and React Router</li>
+                <li><strong>Angular App</strong> (/angular/) - Uses Angular CLI and built-in routing</li>
+                <li><strong>Static App</strong> (current) - Pure HTML, no build tools</li>
+            </ul>
+
+            <a href="/" class="back-link">← Back to Gateway Home</a>
+        </main>
+
+        <footer>
+            <p>Static Micro-Frontend | Sometimes simplicity is the best architecture</p>
+        </footer>
+    </div>
+</body>
+</html>

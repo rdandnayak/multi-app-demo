@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  gateway:
+    build: ./gateway
+    ports:
+      - "8080:80"
+    depends_on:
+      - react-app
+      - angular-app
+      - static-app
+    networks:
+      - mfe-network
+    container_name: mfe-gateway
+
+  react-app:
+    build: ./react-app
+    expose:
+      - "80"
+    networks:
+      - mfe-network
+    container_name: mfe-react
+
+  angular-app:
+    build: ./angular-app
+    expose:
+      - "80"
+    networks:
+      - mfe-network
+    container_name: mfe-angular
+
+  static-app:
+    build: ./static-app
+    expose:
+      - "80"
+    networks:
+      - mfe-network
+    container_name: mfe-static
+
+networks:
+  mfe-network:
+    driver: bridge

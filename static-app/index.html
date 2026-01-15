@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/static/">
+    <title>Static App - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Static HTML/JS App <span class="badge">Vanilla JS</span></h1>
+            <p>Demonstrating base path: <code>/static/</code></p>
+        </header>
+
+        <nav>
+            <a href="/static/" class="active">Home</a>
+            <a href="/static/about.html">About</a>
+            <a href="/static/contact.html">Contact</a>
+        </nav>
+
+        <main>
+            <h2>Welcome to the Static Micro-Frontend</h2>
+
+            <div class="info-box">
+                <h3>About This App</h3>
+                <p>This is a simple static HTML/CSS/JS application served as a micro-frontend. It demonstrates that you don't need a framework to participate in the micro-frontend architecture.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Key Configuration</h3>
+                <p>The critical part of this setup is the <code>&lt;base href="/static/"&gt;</code> tag in the HTML head, which ensures all relative links and assets are resolved correctly.</p>
+            </div>
+
+            <div class="code">
+&lt;!-- All relative URLs resolve relative to /static/ --&gt;<br>
+&lt;base href="/static/"&gt;<br>
+&lt;link rel="stylesheet" href="css/style.css"&gt;<br>
+&lt;!-- Resolves to: /static/css/style.css --&gt;
+            </div>
+
+            <h3>Navigation</h3>
+            <ul>
+                <li>Home (current page)</li>
+                <li><a href="/static/about.html">About Page</a> - Learn more about this app</li>
+                <li><a href="/static/contact.html">Contact Page</a> - Get in touch</li>
+            </ul>
+
+            <a href="/" class="back-link">← Back to Gateway Home</a>
+        </main>
+
+        <footer>
+            <p>Static Micro-Frontend | Deployed independently | No build step required</p>
+        </footer>
+    </div>
+</body>
+</html>
