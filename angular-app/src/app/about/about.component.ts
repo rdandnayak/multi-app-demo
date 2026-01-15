@@ -23,13 +23,13 @@ import { CommonModule } from '@angular/common';
       <div class="info-box">
         <h3>Standalone Components</h3>
         <p>This app uses Angular 17's standalone components architecture:</p>
-        <div class="code-block">@Component({
+        <div class="code-block">&#64;Component({{ '{' }}
   selector: 'app-home',
   standalone: true,
   imports: [CommonModule],
   template: \`...\`
-})
-export class HomeComponent {}</div>
+{{ '}' }})
+export class HomeComponent {{ '{' }}{{ '}' }}</div>
         <p>Benefits: No NgModules required, simpler structure, better tree-shaking</p>
       </div>
 

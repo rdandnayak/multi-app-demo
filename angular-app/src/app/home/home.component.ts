@@ -21,23 +21,23 @@ import { CommonModule } from '@angular/common';
         <h3>Key Configuration</h3>
         <p>The critical configuration for this Angular app includes:</p>
         <div class="code-block">// angular.json
-{
-  "architect": {
-    "build": {
-      "options": {
+{{ '{' }}
+  "architect": {{ '{' }}
+    "build": {{ '{' }}
+      "options": {{ '{' }}
         "baseHref": "/angular/",
         "deployUrl": "/angular/"
-      }
-    }
-  }
-}</div>
+      {{ '}' }}
+    {{ '}' }}
+  {{ '}' }}
+{{ '}' }}</div>
         <div class="code-block">// app.config.ts
-export const appConfig: ApplicationConfig = {
+export const appConfig: ApplicationConfig = {{ '{' }}
   providers: [
     provideRouter(routes),
-    { provide: APP_BASE_HREF, useValue: '/angular/' }
+    {{ '{' }} provide: APP_BASE_HREF, useValue: '/angular/' {{ '}' }}
   ]
-};</div>
+{{ '}' }};</div>
       </div>
 
       <div class="info-box">
