@@ -30,6 +30,8 @@ A complete working demonstration of the **reverse proxy micro-frontend architect
 - **Docker-Based**: Each app runs in its own container
 - **Production Ready**: Deployable to Railway.app or any container platform
 
+> **📚 Want to learn about other micro-frontend patterns?** See [ARCHITECTURE_PATTERNS.md](./ARCHITECTURE_PATTERNS.md) for a comprehensive comparison of Reverse Proxy, Application Shell, Module Federation, and Iframe-based patterns with decision frameworks.
+
 ## Quick Start
 
 ### Prerequisites
@@ -436,6 +438,10 @@ networks:
 
 ## Further Reading
 
+### Internal Documentation
+- **[ARCHITECTURE_PATTERNS.md](./ARCHITECTURE_PATTERNS.md)** - Comprehensive comparison of all micro-frontend patterns (Reverse Proxy, Application Shell, Module Federation, Iframes) with decision frameworks
+
+### External Resources
 - [Micro-frontends.org](https://micro-frontends.org/)
 - [Martin Fowler on Micro-frontends](https://martinfowler.com/articles/micro-frontends.html)
 - [Nginx Reverse Proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/)
